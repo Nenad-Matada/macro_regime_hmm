@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+data/
+output/
+.DS_Store
+
+
+*.csv
+!results/metrics.csv

@@ -1,0 +1,22 @@
+# Macro Regime HMM
+
+# core numerics
+numpy>=1.24,<2.0
+pandas>=2.0,<3.0
+scipy>=1.10,<2.0
+
+# HMM
+hmmlearn>=0.3.0,<0.4.0
+
+# Date
+yfinance>=0.2.40
+fredapi>=0.5.1
+
+# Preprocessing / Metrics
+scikit-learn>1.3,<2.0
+
+# Plotting
+matplotlib>3.7,<4.0
+
+# Environment
+python-dotenv>=1.0

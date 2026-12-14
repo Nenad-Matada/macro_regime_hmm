@@ -1,4 +1,3 @@
-```markdown
 # Cross-Asset Regime Detection with Hidden Markov Models
 ### A causal, forward-filtered approach to Asian FX carry risk management
 
@@ -45,4 +44,4 @@ The regime overlay reduces volatility and drawdown but lowers Sharpe — because
 
 ## Code
 
-GitHub: `[your-repo-link]`
+GitHub: https://github.com/Nenad-Matada/macro_regime_hmm

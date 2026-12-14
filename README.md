@@ -35,3 +35,44 @@ Detects macro risk regimes in an Asian FX carry basket using a Gaussian HMM, wit
 python3.11 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+
+```
+
+Add your FRED API key to `.env` (copy `.env.example` and fill in):
+
+```bash
+FRED_API_KEY=your_key_here
+```
+
+## Run
+
+```bash
+python main.py
+```
+
+Outputs:
+- `regime_backtest.png` — 3-panel chart (cumulative returns, regime probability, strategy drawdown)
+- `results/metrics.csv` — performance statistics
+
+## Project structure
+
+```
+macro_regime_hmm/
+├── data_loader.py      # stationary feature construction
+├── hmm_filter.py       # forward filtering (causal regime probabilities)
+├── regime_labeler.py   # rolling expanding-window HMM fitting + state reordering
+├── backtest.py         # carry basket + regime-conditioned backtest
+├── main.py             # orchestration
+├── requirements.txt
+└── research_note.md    # 2-page write-up
+```
+
+## Data sources
+
+- FX: `yfinance` (`USDINR=X`, `USDIDR=X`, `USDJPY=X`)
+- Yield spread: FRED `T10Y2Y`
+- Short rates: FRED `INDIR3TIB01STM`, `IR3TIB01IDM156N`, `IR3TIB01JPM156N`
+
+## License
+
+MIT — see [LICENSE](LICENSE).

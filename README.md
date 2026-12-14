@@ -2,6 +2,9 @@
 
 Detects macro risk regimes in an Asian FX carry basket using a Gaussian HMM, with **causal (forward-filtered) regime probabilities** and a regime-conditioned backtest.
 
+### Quick Results
+Regime-conditioned overlay cuts max drawdown from −9.2% to −7.5% and vol by 26% vs unconditional Asian FX carry.
+
 ## What this does
 
 1. Builds stationary features from Asian FX (INR, IDR, JPY) and US yield data
@@ -28,6 +31,8 @@ Detects macro risk regimes in an Asian FX carry basket using a Gaussian HMM, wit
 | Max drawdown | −9.18% | −7.46% |
 
 **Interpretation:** the regime overlay reduces volatility by 26% and max drawdown by 19%, at the cost of lower return. The signal is a **risk-management tool**, not a return enhancer — the correct framing for a regime overlay.
+
+![Backtest](regime_backtest.png)
 
 ## Setup
 
